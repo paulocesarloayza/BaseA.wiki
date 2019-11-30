@@ -13,20 +13,20 @@ public double SaveProject
 get { return _saveproject; }
 }
 
-public Person(string name, double saveproject; 
+public Company(string name, double saveproject) 
 {
-Name = name;
-_saveproject; = saveproject; 
+_name = name;
+_saveproject = saveproject; 
 }
 
 public void Save(double save)
 {
-_saveproject; += save;
+_saveproject += save;
 }
 
 public void Spend(double save)
 {
-_saveproject; += save;
+_saveproject += save;
 }
 public void ChangeName(string name)
 {
